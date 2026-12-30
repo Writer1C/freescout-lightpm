@@ -1,0 +1,23 @@
+{
+    "name": "LightPM",
+    "alias": "lightpm",
+    "description": "Lightweight Task & Project Portfolio Management for FreeScout: deadlines with audited rescheduling, group checklists with mandatory completion reports, 1-click linked sub-tickets, creator-only acceptance, virtual no-IMAP task mailboxes, and Projects/Tasks dashboard (7 languages, Light & Dark Mode).",
+    "author": "Slava Levadny (Writer1C)",
+    "authorUrl": "https://github.com/Writer1C",
+    "detailsUrl": "https://github.com/Writer1C/freescout-lightpm",
+    "latestVersionUrl": "https://raw.githubusercontent.com/Writer1C/freescout-lightpm/main/module.json",
+    "version": "1.0.0",
+    "img": "/modules/lightpm/img/logo.svg",
+    "keywords": ["freescout", "tasks", "project-management", "lightpm", "deadlines", "checklist", "internal"],
+    "active": 1,
+    "order": 0,
+    "providers": [
+        "Modules\\LightPM\\Providers\\LightPMServiceProvider"
+    ],
+    "aliases": {},
+    "files": [
+        "Providers/LightPMServiceProvider.php",
+        "Http/Controllers/LightPMController.php"
+    ],
+    "requires": []
+}

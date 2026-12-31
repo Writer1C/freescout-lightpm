@@ -18,7 +18,7 @@
 @endphp
 
 <style nonce="{{ \Helper::cspNonce() }}">
-    .lpm-page { max-width: 1280px; margin: 18px auto 40px; padding: 0 18px; }
+    .lpm-page { max-width: 1280px; min-height: calc(100vh - 140px); margin: 18px auto 40px; padding: 0 18px; }
     .lpm-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
     .lpm-title { font-size: 22px; font-weight: 700; margin: 0; }
     .lpm-kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 18px; }
